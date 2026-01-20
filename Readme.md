@@ -17,3 +17,4 @@ This project involves the creation of an interactive Sales dashboard in Excel ut
 - Sodapop is the largest Coca-Cola retailer with total sales exceeding $4 million.
 
 ### Dashboard
+https://github.com/sharmila1320/Coca-Cola-Analysis_Excel/blob/main/Coco-Cola_Sales_Dashboard.png
